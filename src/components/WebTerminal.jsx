@@ -12,7 +12,7 @@ const COMMANDS = {
     '│  projects  - Lab setups & field installation records     │',
     '│  cert      - Certifications & educational credentials    │',
     '│  ping      - Network latency check                       │',
-    '│  neofetch  - TKJ workstation system specifications       │',
+    '│  neofetch  - RASENNN16 infrastructure workstation       │',
     '│  contact   - Contact details for collaboration/hiring    │',
     '│  clear     - Clear terminal buffer                       │',
     '└──────────────────────────────────────────────────────────┘',
@@ -20,15 +20,15 @@ const COMMANDS = {
   whoami: () => [
     '',
     '  ╔════════════════════════════════════════════════════════╗',
-    '  ║  🎓 Junior Network Technician & IT Support             ║',
+    '  ║  RASENNN16 — Junior Network Technician & IT Support     ║',
     '  ╠════════════════════════════════════════════════════════╣',
     '  ║                                                        ║',
-    '  ║  Background : Vocational High School Graduate (SMK)    ║',
-    '  ║  Major      : Computer and Network Engineering (TKJ)   ║',
-    '  ║  Focus      : LAN Installation, PC Assembly,           ║',
-    '  ║               Linux Server, CCTV & IT Support          ║',
-    '  ║  Experience : 6 Months Industry Internship             ║',
-    '  ║  Location   : Indonesia 🇮🇩                             ║',
+    '  ║  Credential : BNSP Certified JNA (LSP TD)              ║',
+    '  ║  Education  : TJKT Graduate 2026 • Undergraduate Sem 1 ║',
+    '  ║  Focus      : MikroTik, LAN, Linux Server, CCTV,       ║',
+    '  ║               Proxmox Virtualization & IT Support      ║',
+    '  ║  Experience : ASLAB 2024-2025 • IT Intern Jan-Mar 2026 ║',
+    '  ║  Location   : Jakarta, Indonesia                       ║',
     '  ║  Status     : 🟢 Ready for IT Support / Network Tech   ║',
     '  ║                                                        ║',
     '  ║  "Dedicated to building dependable hardware setups,   ║',
@@ -65,23 +65,23 @@ const COMMANDS = {
   skills: () => [
     '',
     '  ┌── Hardware & Assembly ─────────────────────────────────┐',
-    '  │ ● PC Assembly / Lab Workstations      ██████████ 95%   │',
-    '  │ ● Storage (SSD/HDD) & RAM Upgrades    ██████████ 92%   │',
-    '  │ ● Hardware Diagnostics & Maintenance  █████████░ 90%   │',
+    '  │ ● PC Assembly / Lab Workstations   │',
+    '  │ ● Storage (SSD/HDD) & RAM Upgrades   │',
+    '  │ ● Hardware Diagnostics & Maintenance   │',
     '  └────────────────────────────────────────────────────────┘',
     '',
     '  ┌── Networking & Cabling ────────────────────────────────┐',
-    '  │ ● UTP RJ45 Crimping (Straight/Cross)  ██████████ 98%   │',
-    '  │ ● MikroTik RouterOS & Winbox Setup    █████████░ 88%   │',
-    '  │ ● Access Point & Wireless LAN Setup   █████████░ 90%   │',
-    '  │ ● VLAN, DHCP & Routing Configuration  ████████░░ 85%   │',
+    '  │ ● UTP RJ45 Crimping (Straight/Cross)   │',
+    '  │ ● MikroTik RouterOS & Winbox Setup   │',
+    '  │ ● Access Point & Wireless LAN Setup   │',
+    '  │ ● VLAN, DHCP & Routing Configuration   │',
     '  └────────────────────────────────────────────────────────┘',
     '',
     '  ┌── Server & Operating Systems ──────────────────────────┐',
-    '  │ ● Debian / Ubuntu Linux Server        ████████░░ 85%   │',
-    '  │ ● Windows Client & Server Operations  █████████░ 90%   │',
-    '  │ ● MySQL Database / XAMPP Stack        ████████░░ 80%   │',
-    '  │ ● CCTV IP Camera & DVR/NVR Setup      █████████░ 92%   │',
+    '  │ ● Debian / Ubuntu Linux Server   │',
+    '  │ ● Windows Client & Server Operations   │',
+    '  │ ● MySQL Database / XAMPP Stack   │',
+    '  │ ● CCTV IP Camera & DVR/NVR Setup   │',
     '  └────────────────────────────────────────────────────────┘',
     '',
   ],
@@ -102,14 +102,26 @@ const COMMANDS = {
     '      Scope: CCTV unit deployment and DVR/NVR recorder integration',
     '      Tools: Coaxial/UTP, IP Camera, DVR/NVR, Network Monitoring',
     '',
+    '  [4] 🖥️ Server Virtualization',
+    '      Scope: Multiple OS instances for infrastructure services',
+    '      Tools: Proxmox, Debian, Windows Server, VMware',
+    '',
+    '  [5] 🌐 Lab Infrastructure',
+    '      Scope: School lab network design and implementation',
+    '      Tools: Cisco, LAN, Subnetting, Switching',
+    '',
+    '  [6] 🏠 IoT Smart Home',
+    '      Scope: Basic home automation and remote monitoring',
+    '      Tools: Arduino, C++, Sensors, Blynk',
+    '',
   ],
   cert: () => [
     '',
     '  🏅 Credentials & Qualifications:',
     '  ----------------------------------------------------------',
-    '  1. Vocational High School Diploma (Computer & Network Engineering)',
-    '  2. 6 Months Industry Internship Certificate (IT Technician)',
-    '  3. MikroTik MTCNA / Basic Networking Competence Certificate',
+    '  1. BNSP Certified Junior Network Administrator (JNA) — LSP TD',
+    '  2. TJKT Graduate (2026)',
+    '  3. Undergraduate Student, Semester 1 (currently enrolled)',
     '',
   ],
   contact: () => [
@@ -119,7 +131,8 @@ const COMMANDS = {
     '  │  Role    : Junior Network Technician & IT Support      │',
     '  │  Status  : 🟢 Ready for employment / contracts         │',
     '  │  Field   : Network, PC Assembly, Server & Maintenance  │',
-    '  │  Direct  : Scroll down to the Contact Form below       │',
+    '  │  GitHub  : github.com/RASENNN16                        │',
+    '  │  IG      : instagram.com/rasennn16                     │',
     '  │                                                        │',
     '  └────────────────────────────────────────────────────────┘',
     '',
@@ -139,18 +152,18 @@ const COMMANDS = {
   },
   neofetch: () => [
     '',
-    '         .---.        root@tkj-workstation',
+    '         .---.        root@rasennn16',
     '        /     \\       ────────────────────',
     '       | () () |      OS: Debian GNU/Linux 12 (Bookworm)',
     '        \\  -  /       Host: Lab Workstation Rig (Custom PC)',
     '         /   \\        Kernel: 6.1.0-tkj-net',
-    '        /|   |\\       Uptime: 6 months internship record',
+    '        /|   |\\       Credential: BNSP Certified JNA',
     '       / |   | \\      Shell: /bin/bash (RouterOS & SSH ready)',
     '      (_/     \\_)     Terminal: xterm-256color',
     '                      CPU: Multi-Core Hardware Platform',
     '                      RAM: 16GB DDR4 High-Speed RAM',
     '                      Networking: MikroTik RouterOS + Gigabit LAN',
-    '                      Specialty: Hardware Assembly, Cabling, CCTV',
+    '                      Specialty: MikroTik, Linux, CCTV, Proxmox',
     '',
   ],
 }
@@ -160,7 +173,7 @@ export default function WebTerminal() {
     {
       type: 'output',
       lines: [
-        'TKJ Workstation Terminal v2.4 (GNU/Linux)',
+        'RASENNN16 Infrastructure Terminal v2.4 (GNU/Linux)',
         'Type "help" to view technician credentials, skills, and lab projects.',
         '',
       ],
@@ -242,7 +255,7 @@ export default function WebTerminal() {
             <div className="w-3 h-3 rounded-full bg-terminal-amber"></div>
             <div className="w-3 h-3 rounded-full bg-terminal-green"></div>
           </div>
-          <span className="text-xs text-slate-400 ml-2">bash — root@tkj-station: ~</span>
+          <span className="text-xs text-slate-400 ml-2">bash — root@rasennn16: ~</span>
         </div>
         <div className="flex items-center gap-1.5 text-slate-500">
           <TerminalIcon size={12} />
@@ -260,7 +273,7 @@ export default function WebTerminal() {
           <div key={i} className="mb-1">
             {entry.type === 'input' ? (
               <div className="flex gap-2">
-                <span className="text-matrix">technician@tkj</span>
+                <span className="text-matrix">rasennn16@infra</span>
                 <span className="text-slate-500">:</span>
                 <span className="text-terminal-cyan">~</span>
                 <span className="text-slate-500">$</span>
@@ -278,7 +291,7 @@ export default function WebTerminal() {
 
         {/* Input line */}
         <div className="flex gap-2 items-center">
-          <span className="text-matrix">technician@tkj</span>
+          <span className="text-matrix">rasennn16@infra</span>
           <span className="text-slate-500">:</span>
           <span className="text-terminal-cyan">~</span>
           <span className="text-slate-500">$</span>

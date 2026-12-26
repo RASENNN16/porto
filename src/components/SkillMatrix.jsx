@@ -6,9 +6,9 @@ const services = [
   { name: 'mikrotik.service', desc: 'MikroTik RouterOS, Winbox & DHCP', status: 'active', sub: 'running', icon: Network, uptime: 'VLAN / Routing up', color: 'text-terminal-green' },
   { name: 'debian-server.service', desc: 'Debian / Ubuntu Local Web Server', status: 'active', sub: 'running', icon: Server, uptime: 'Apache / Nginx up', color: 'text-terminal-cyan' },
   { name: 'cctv-nvr.service', desc: 'CCTV IP Camera & DVR/NVR Mapping', status: 'active', sub: 'running', icon: Video, uptime: '15+ nodes active', color: 'text-terminal-amber' },
-  { name: 'hardware-support.service', desc: 'Hardware Maintenance & Thermal Paste', status: 'active', sub: 'running', icon: Wrench, uptime: 'Diagnostic passed', color: 'text-matrix' },
-  { name: 'storage-upgrade.service', desc: 'SSD / HDD & RAM Upgrades', status: 'active', sub: 'running', icon: HardDrive, uptime: 'Optimal transfer', color: 'text-terminal-cyan' },
-  { name: 'database-web.service', desc: 'MySQL / XAMPP & Basic Web Host', status: 'active', sub: 'running', icon: Database, uptime: 'Port 3306 / 80', color: 'text-terminal-amber' },
+  { name: 'hardware-support.service', desc: 'Hardware Maintenance & Troubleshooting', status: 'active', sub: 'running', icon: Wrench, uptime: 'Diagnostic passed', color: 'text-matrix' },
+  { name: 'virtualization.service', desc: 'Proxmox & VMware Virtualization', status: 'active', sub: 'running', icon: HardDrive, uptime: 'VMs running', color: 'text-terminal-cyan' },
+  { name: 'database-web.service', desc: 'MySQL, Windows Server & Web Support', status: 'active', sub: 'running', icon: Database, uptime: 'Wireshark ready', color: 'text-terminal-amber' },
 ]
 
 export default function SkillMatrix() {
@@ -22,7 +22,7 @@ export default function SkillMatrix() {
             <div className="w-3 h-3 rounded-full bg-terminal-amber"></div>
             <div className="w-3 h-3 rounded-full bg-terminal-green"></div>
           </div>
-          <span className="text-xs text-slate-400 ml-2">systemctl status --tkj-services</span>
+          <span className="text-xs text-slate-400 ml-2">systemctl status --rasennn16-services</span>
         </div>
         <Server size={14} className="text-terminal-amber" />
       </div>

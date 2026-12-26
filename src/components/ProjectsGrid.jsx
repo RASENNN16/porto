@@ -1,4 +1,4 @@
-import { Server, Monitor, Video, Wrench, Network, Database } from 'lucide-react'
+import { Server, Monitor, Video, Network, Cpu } from 'lucide-react'
 
 const projects = [
   {
@@ -15,11 +15,11 @@ const projects = [
   {
     title: 'Local Linux Server Setup',
     subtitle: 'Debian Storage & Web Server',
-    desc: 'Debian GNU/Linux server installation, configuring Apache/Nginx local web server, Samba local file sharing, and MySQL database during internship.',
-    stack: ['Linux Server', 'Debian', 'Apache/Nginx', 'Samba'],
+    desc: 'Debian server setup for local web and storage services with Apache/Nginx and MySQL database support.',
+    stack: ['Linux Server', 'Debian', 'Apache/Nginx', 'MySQL'],
     status: 'completed',
     icon: Server,
-    badge: 'Debian 12',
+    badge: 'Debian Server',
     image: '/server.jpeg',
     color: 'text-terminal-cyan',
   },
@@ -35,38 +35,38 @@ const projects = [
     color: 'text-terminal-amber',
   },
   {
-    title: 'LAN Installation & MikroTik Setup',
-    subtitle: 'Enterprise Local Network Infrastructure',
-    desc: 'UTP Cat6 cabling (straight & cross RJ45 crimping), patch panel termination, switch configuration, and basic MikroTik router setup (VLAN, DHCP, Firewall).',
-    stack: ['MikroTik RouterOS', 'Winbox', 'UTP Cabling', 'VLAN'],
+    title: 'Server Virtualization',
+    subtitle: 'Proxmox Virtual Environment',
+    desc: 'Multiple operating system instances using Proxmox, Debian, and Windows Server for infrastructure practice and service deployment.',
+    stack: ['Proxmox', 'Debian', 'Windows Server', 'VMware'],
     status: 'completed',
-    icon: Network,
-    badge: 'Gigabit LAN',
+    icon: Server,
+    badge: 'Virtualization',
     image: null,
     color: 'text-terminal-green',
   },
   {
-    title: 'Hardware Maintenance & Overhaul',
-    subtitle: 'Diagnostic & Thermal Management',
-    desc: 'Routine maintenance of computer workstations, dust cleaning, thermal paste replacement, RAM/SSD storage upgrades, and hardware fault diagnostic.',
-    stack: ['Hardware Diagnostic', 'Thermal Repaste', 'RAM/SSD Upgrade'],
+    title: 'Lab Infrastructure',
+    subtitle: 'Cisco Network Design & Subnetting',
+    desc: 'School lab network design and implementation using Cisco basics, LAN switching, IP addressing, and subnetting.',
+    stack: ['Cisco', 'LAN', 'Subnetting', 'Switching'],
     status: 'completed',
-    icon: Wrench,
-    badge: 'Preventive Care',
+    icon: Network,
+    badge: 'Network Lab',
     image: null,
     color: 'text-matrix',
   },
   {
-    title: 'Web & Database Support System',
-    subtitle: 'Internal Data & Hosting Management',
-    desc: 'Simple internal dashboard interface using HTML, CSS, and PHP connected to MySQL database for local record tracking and data entry.',
-    stack: ['HTML/CSS', 'PHP Basic', 'MySQL', 'XAMPP'],
+    title: 'IoT Smart Home',
+    subtitle: 'Arduino Automation System',
+    desc: 'Basic smart-home automation using Arduino, C++, sensors, and Blynk for remote monitoring and control.',
+    stack: ['Arduino', 'C++', 'Sensors', 'Blynk'],
     status: 'completed',
-    icon: Database,
-    badge: 'Internal Tool',
+    icon: Cpu,
+    badge: 'IoT Project',
     image: null,
     color: 'text-terminal-cyan',
-  },
+  }
 ]
 
 export default function ProjectsGrid() {
@@ -144,7 +144,7 @@ export default function ProjectsGrid() {
               {/* Status footer banner */}
               <div className="px-4 py-2 bg-terminal-surface/40 border-t border-terminal-border flex items-center justify-between text-[11px] text-slate-400 font-mono">
                 <span>Status: <span className="text-terminal-green font-semibold">VERIFIED & DEPLOYED</span></span>
-                <span className="text-slate-500">TKJ Lab / Field</span>
+                <span className="text-slate-500">RASENNN16 / Field</span>
               </div>
             </div>
           )

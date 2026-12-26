@@ -33,7 +33,7 @@ export default function StatusBar() {
         <div className="flex items-center gap-4">
           <div className="flex items-center gap-1.5 text-matrix">
             <Activity size={12} className="animate-pulse" />
-            <span className="font-semibold">root@portfolio</span>
+            <span className="font-semibold">root@rasennn16</span>
           </div>
           <div className="hidden sm:flex items-center gap-1.5 text-slate-400">
             <Wifi size={12} />

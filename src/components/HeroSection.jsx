@@ -72,7 +72,7 @@ export default function HeroSection() {
             {/* Foto profil: letakkan foto di folder public/ misal /foto lab.jpg atau /profile.jpg */}
             <img
               src="profile.png"
-              alt="Junior Network Technician"
+              alt="RASENNN16 — Junior Network Technician & IT Support"
               className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
               onLoad={() => setImageLoaded(true)}
             />
@@ -102,14 +102,14 @@ export default function HeroSection() {
           {/* Greeting badge */}
           <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full glass-terminal border border-terminal-border text-xs mb-3">
             <Terminal size={12} className="text-matrix" />
-            <span className="text-slate-400">SMK TKJ Graduate • Computer & Network Engineering</span>
+            <span className="text-slate-400">RASENNN16 • BNSP Certified Junior Network Administrator</span>
           </div>
 
           {/* Name & Title */}
           <h1 className="text-3xl md:text-5xl font-bold text-slate-100 mb-2 tracking-tight">
-            Network & Hardware
+            RASENNN16
             <span className="block text-transparent bg-clip-text bg-gradient-to-r from-matrix via-terminal-cyan to-terminal-amber">
-              Infrastructure Technician
+              Junior Network Technician & IT Support
             </span>
           </h1>
 
@@ -120,20 +120,20 @@ export default function HeroSection() {
 
           {/* Bio from previous portfolio */}
           <p className="text-sm md:text-base text-slate-400 mb-6 leading-relaxed max-w-2xl mx-auto lg:mx-0">
-            A Vocational High School graduate specializing in <span className="text-slate-200 font-semibold">Computer and Network Engineering (TKJ)</span>,
-            with practical experience in local area network (LAN) installation, computer hardware assembly & maintenance,
-            CCTV deployment, as well as basic Linux server and cloud hosting management.
+            IT infrastructure technician focused on <span className="text-slate-200 font-semibold">Advanced Networking & Server Management</span>,
+            with experience as a Computer Laboratory Assistant and IT Intern. Hands-on with MikroTik and LAN installation,
+            Debian/Ubuntu servers, CCTV DVR/NVR systems, hardware support, and Proxmox virtualization.
           </p>
 
           {/* Info pills */}
           <div className="flex flex-wrap justify-center lg:justify-start gap-4 mb-6 text-xs text-slate-400">
             <div className="flex items-center gap-1.5">
               <MapPin size={13} className="text-terminal-red" />
-              <span>Indonesia 🇮🇩</span>
+              <span>Jakarta, Indonesia</span>
             </div>
             <div className="flex items-center gap-1.5">
               <Briefcase size={13} className="text-terminal-amber" />
-              <span>Open to Full-Time / On-site / Project</span>
+              <span>Open to Internship / Part-Time / Full-Time</span>
             </div>
           </div>
 
@@ -144,7 +144,7 @@ export default function HeroSection() {
               { icon: Network, label: 'MikroTik & LAN Setup', color: 'text-terminal-cyan' },
               { icon: HardDrive, label: 'Debian / Ubuntu Server', color: 'text-terminal-green' },
               { icon: Shield, label: 'CCTV & IP Camera', color: 'text-terminal-amber' },
-              { icon: Wrench, label: 'Maintenance & Cabling', color: 'text-slate-300' },
+              { icon: Wrench, label: 'Proxmox Virtualization', color: 'text-slate-300' },
             ].map(({ icon: Icon, label, color }) => (
               <div
                 key={label}
@@ -182,7 +182,7 @@ export default function HeroSection() {
           { value: '35+', label: 'PCs Assembled / Configured', sub: 'School Lab & Workstations', color: 'text-matrix' },
           { value: '20+', label: 'Network Nodes Installed', sub: 'UTP / MikroTik Router', color: 'text-terminal-cyan' },
           { value: '15+', label: 'CCTV Nodes Setup', sub: 'IP/Analog & DVR/NVR', color: 'text-terminal-amber' },
-          { value: '6 Mos', label: 'Internship Experience', sub: 'Field IT & Industry Training', color: 'text-terminal-green' },
+          { value: '3 Mos', label: 'Internship Experience', sub: 'Jan–Mar 2026 • Cloud Infrastructure', color: 'text-terminal-green' },
         ].map((stat) => (
           <div
             key={stat.label}

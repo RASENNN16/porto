@@ -1,4 +1,4 @@
-import { Terminal, Mail, Heart, ArrowUp, Cpu, Server, Network, Wrench } from 'lucide-react'
+import { Terminal, ArrowUp } from 'lucide-react'
 
 function GithubIcon({ size = 16, className = '' }) {
   return (
@@ -15,6 +15,16 @@ function LinkedinIcon({ size = 16, className = '' }) {
       <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/>
       <rect width="4" height="12" x="2" y="9"/>
       <circle cx="4" cy="4" r="2"/>
+    </svg>
+  )
+}
+
+function InstagramIcon({ size = 16, className = '' }) {
+  return (
+    <svg xmlns="http://www.w3.org/2000/svg" width={size} height={size} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className={className}>
+      <rect width="20" height="20" x="2" y="2" rx="5" ry="5"/>
+      <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/>
+      <line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/>
     </svg>
   )
 }
@@ -38,7 +48,7 @@ export default function Footer() {
               <Terminal size={18} className="text-matrix" />
             </div>
             <div>
-              <div className="text-sm text-slate-100 font-bold">Junior Network Technician & IT Support</div>
+              <div className="text-sm text-slate-100 font-bold">RASENNN16 — Junior Network Technician & IT Support</div>
               <div className="text-[11px] text-slate-400">
                 Ready to contribute to IT operations, hardware maintenance, and network infrastructure.
               </div>
@@ -48,9 +58,9 @@ export default function Footer() {
           {/* Social links */}
           <div className="flex items-center gap-3">
             {[
-              { icon: GithubIcon, label: 'GitHub', href: '#', color: 'hover:text-slate-100 hover:border-slate-400' },
-              { icon: LinkedinIcon, label: 'LinkedIn', href: '#', color: 'hover:text-terminal-cyan hover:border-terminal-cyan/50' },
-              { icon: Mail, label: 'Email', href: 'mailto:contact@example.com', color: 'hover:text-terminal-amber hover:border-terminal-amber/50' },
+              { icon: GithubIcon, label: 'GitHub', href: 'https://github.com/RASENNN16', color: 'hover:text-slate-100 hover:border-slate-400' },
+              { icon: LinkedinIcon, label: 'LinkedIn', href: 'https://www.linkedin.com/in/alif-kumara-rasendriya-b78b06389/', color: 'hover:text-terminal-cyan hover:border-terminal-cyan/50' },
+              { icon: InstagramIcon, label: 'Instagram', href: 'https://www.instagram.com/rasennn16/', color: 'hover:text-terminal-amber hover:border-terminal-amber/50' },
             ].map(({ icon: Icon, label, href, color }) => (
               <a
                 key={label}
@@ -70,14 +80,14 @@ export default function Footer() {
         {/* Bottom row */}
         <div className="flex flex-col md:flex-row items-center justify-between gap-4">
           <div className="flex items-center gap-2 text-xs text-slate-400">
-            <span>Built with practical Computer & Network Engineering expertise</span>
+            <span>BNSP Certified Junior Network Administrator • Jakarta, Indonesia</span>
             <span className="text-slate-600">|</span>
-            <span>© {new Date().getFullYear()} Personal Portfolio</span>
+            <span>© {new Date().getFullYear()} RASENNN16</span>
           </div>
 
           <div className="flex items-center gap-4">
             <div className="text-[11px] text-slate-500 font-mono">
-              35+ PCs • 20+ Nodes • 15+ CCTV • 6 Mos Internship
+              35+ PCs • 20+ Nodes • 15+ CCTV • 3 Mos Internship
             </div>
             <button
               onClick={scrollToTop}
