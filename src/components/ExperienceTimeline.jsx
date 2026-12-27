@@ -36,7 +36,7 @@ const experiences = [
   {
     role: 'Computer Laboratory Assistant (ASLAB)',
     company: 'School Computer Laboratory',
-    period: '2024 – 2025',
+    period: '2024 – 2025 · 1 year, Grade 11',
     desc: 'Assembled and set up 30+ PC workstation units, performed cable management, crimped RJ45 UTP network cables, configured local network switching, and supported daily lab operations.',
     tags: ['30+ Workstations', 'RJ45 Crimping', 'Switching', 'Cable Management', 'Lab Support'],
     active: false,
