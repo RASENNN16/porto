@@ -9,7 +9,6 @@ const projects = [
     status: 'completed',
     icon: Monitor,
     badge: '30+ Units',
-    image: '/foto lab.jpg',
     color: 'text-matrix',
   },
   {
@@ -20,7 +19,6 @@ const projects = [
     status: 'completed',
     icon: Server,
     badge: 'Debian Server',
-    image: '/server.jpeg',
     color: 'text-terminal-cyan',
   },
   {
@@ -31,7 +29,6 @@ const projects = [
     status: 'completed',
     icon: Video,
     badge: '15+ Nodes',
-    image: '/serverbanyak.jpeg',
     color: 'text-terminal-amber',
   },
   {
@@ -42,7 +39,6 @@ const projects = [
     status: 'completed',
     icon: Server,
     badge: 'Virtualization',
-    image: null,
     color: 'text-terminal-green',
   },
   {
@@ -53,7 +49,6 @@ const projects = [
     status: 'completed',
     icon: Network,
     badge: 'Network Lab',
-    image: null,
     color: 'text-matrix',
   },
   {
@@ -64,7 +59,6 @@ const projects = [
     status: 'completed',
     icon: Cpu,
     badge: 'IoT Project',
-    image: null,
     color: 'text-terminal-cyan',
   }
 ]

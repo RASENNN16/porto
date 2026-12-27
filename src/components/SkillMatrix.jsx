@@ -1,4 +1,4 @@
-import { Server, Shield, Cpu, HardDrive, Network, Wrench, Video, Database } from 'lucide-react'
+import { Server, Cpu, HardDrive, Network, Wrench, Video, Database } from 'lucide-react'
 
 const services = [
   { name: 'pc-assembly.service', desc: 'PC Assembly & Lab Setup (35+ Units)', status: 'active', sub: 'running', icon: Cpu, uptime: '35 units deployed', color: 'text-matrix' },
