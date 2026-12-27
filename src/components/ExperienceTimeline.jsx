@@ -1,4 +1,4 @@
-import { Award, BookOpen, Shield, GraduationCap, Briefcase, Network, Server } from 'lucide-react'
+import { Award, BookOpen, GraduationCap } from 'lucide-react';
 
 const certifications = [
   {

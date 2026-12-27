@@ -27,5 +27,8 @@ Website portofolio pribadi dengan tampilan interaktif bergaya sistem operasi **L
 
 1. **Clone repository ini:**
    ```bash
-   git clone [https://github.com/RASENNN16/porto.git](https://github.com/RASENNN16/porto.git)
+   git clone https://github.com/RASENNN16/porto.git
    cd porto
+   npm install
+   npm run dev
+   ```

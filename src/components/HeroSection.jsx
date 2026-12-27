@@ -1,5 +1,5 @@
 import { useState, useEffect } from 'react'
-import { Terminal, Shield, Cpu, MapPin, Briefcase, Download, Wrench, HardDrive, Network } from 'lucide-react'
+import { Terminal, Shield, Cpu, MapPin, Briefcase, Wrench, HardDrive, Network } from 'lucide-react'
 
 function TypingText({ texts, speed = 100, pause = 2000 }) {
   const [displayText, setDisplayText] = useState('')
@@ -41,7 +41,7 @@ function TypingText({ texts, speed = 100, pause = 2000 }) {
 }
 
 export default function HeroSection() {
-  const [imageLoaded, setImageLoaded] = useState(false)
+  const [, setImageLoaded] = useState(false)
 
   const typingTexts = [
     'Junior Network Technician',
