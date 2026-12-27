@@ -1,34 +1,20 @@
-# 🐧 Linux-Themed Developer Portfolio
+# RASENNN16 — Portofolio 3D Interaktif
 
-Website portofolio pribadi dengan tampilan interaktif bergaya sistem operasi **Linux**, dibangun menggunakan **React** dan **Vite**.
+Portofolio 3D interaktif RASENNN16 (Junior Network Technician & IT Support) dalam satu file `index.html`, dengan Three.js via CDN dan scroll-driven chapters.
 
-🔗 **Live Demo:** [portfolio-linux-eta.vercel.app](https://portfolio-linux-eta.vercel.app)
+Live: https://portfolio-linux-eta.vercel.app/
 
----
+## Struktur
 
-## ✨ Fitur Utama
-* **Linux Desktop Experience:** Antarmuka unik terinspirasi dari lingkungan desktop/terminal Linux.
-* **Performa Cepat:** Dibangun dengan Vite untuk *loading* yang ringan dan responsif.
-* **Profil & Showcase Project:** Menampilkan profil pribadi, keahlian, serta daftar proyek yang pernah dikerjakan.
-* **Responsive Design:** Nyaman diakses melalui desktop maupun perangkat mobile.
+- `index.html` — seluruh situs (markup, style, dan script) dalam satu file
+- `favicon.svg` — ikon situs
 
----
+## Menjalankan Lokal
 
-## 🛠️ Tech Stack
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
+Tidak perlu build. Buka `index.html` langsung di browser, atau jalankan static server:
 
----
+```bash
+python3 -m http.server 8000
+```
 
-## 🚀 Menjalankan Secara Lokal
-
-1. **Clone repository ini:**
-   ```bash
-   git clone https://github.com/RASENNN16/porto.git
-   cd porto
-   npm install
-   npm run dev
-   ```
+lalu buka http://localhost:8000
