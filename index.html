@@ -1,10 +1,10 @@
 <!DOCTYPE html>
-<html lang="id">
+<html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <title>RASENNN16 — Lab 3D Portfolio</title>
-<meta name="description" content="Portofolio 3D interaktif RASENNN16 — Junior Network Technician & IT Support, Jakarta.">
+<meta name="description" content="Interactive 3D portfolio of RASENNN16 — Junior Network Technician & IT Support, Jakarta.">
 <link rel="icon" type="image/svg+xml" href="/favicon.svg">
 <style>
   :root{
@@ -238,35 +238,35 @@
 <header id="topbar">
   <div>
     <div class="brandMini">RASEN<em>NN16</em> // LAB_3D</div>
-    <div id="chapterTag">Bab 01 — Hero</div>
+    <div id="chapterTag">Chapter 01 — Hero</div>
   </div>
   <div class="topBtns">
-    <button id="arToggle" class="ctlBtn" aria-pressed="true" aria-label="Nyalakan atau matikan label AR"><span class="dot"></span>Label AR</button>
+    <button id="arToggle" class="ctlBtn" aria-pressed="true" aria-label="Toggle AR labels"><span class="dot"></span>AR Labels</button>
   </div>
 </header>
 
-<nav id="rail" aria-label="Navigasi chapter lab">
+<nav id="rail" aria-label="Lab chapter navigation">
   <div id="railTrack"><div id="railFill"></div></div>
   <button class="railBtn active" data-ch="0" aria-label="Chapter 1, Hero">01<span class="rlabel">Hero</span></button>
-  <button class="railBtn" data-ch="1" aria-label="Chapter 2, Network dan MikroTik">02<span class="rlabel">Network</span></button>
+  <button class="railBtn" data-ch="1" aria-label="Chapter 2, Network and MikroTik">02<span class="rlabel">Network</span></button>
   <button class="railBtn" data-ch="2" aria-label="Chapter 3, Lab PC">03<span class="rlabel">Lab PC</span></button>
   <button class="railBtn" data-ch="3" aria-label="Chapter 4, CCTV">04<span class="rlabel">CCTV</span></button>
-  <button class="railBtn" data-ch="4" aria-label="Chapter 5, Server Debian dan MySQL">05<span class="rlabel">Server</span></button>
-  <button class="railBtn" data-ch="5" aria-label="Chapter 6, Kontak dan orbit bebas">06<span class="rlabel">Kontak</span></button>
+  <button class="railBtn" data-ch="4" aria-label="Chapter 5, Debian and MySQL Server">05<span class="rlabel">Server</span></button>
+  <button class="railBtn" data-ch="5" aria-label="Chapter 6, Contact and free orbit">06<span class="rlabel">Contact</span></button>
 </nav>
 
-<aside id="card" class="pos-bl" aria-label="Informasi chapter">
+<aside id="card" class="pos-bl" aria-label="Chapter information">
   <div class="cardInner" id="cardInner"></div>
 </aside>
 
-<div id="orbitHint">Drag untuk orbit bebas &nbsp;·&nbsp; klik 01–05 untuk kembali</div>
+<div id="orbitHint">Drag for free orbit &nbsp;·&nbsp; click 01–05 to go back</div>
 <div id="toast" role="status"></div>
 
-<div id="intro" role="dialog" aria-label="Intro denah lab">
+<div id="intro" role="dialog" aria-label="Lab floorplan intro">
   <div class="introInner">
     <div class="kicker">Loading Workspace</div>
     <h1>RASEN<span>NN16</span></h1>
-    <div class="sub">Denah Lab — Jakarta</div>
+    <div class="sub">Lab Floorplan — Jakarta</div>
     <svg id="planSvg" viewBox="0 0 600 380" aria-hidden="true">
       <rect class="draw" x="40" y="30" width="520" height="320" pathLength="100"/>
       <rect class="draw d2" x="60" y="48" width="42" height="22" pathLength="100"/>
@@ -514,9 +514,9 @@ function screenBase(ctx,w,h,title){
   for(let y=28;y<h;y+=4) ctx.fillRect(0,y,w,1);
 }
 const termTex = makeTex(512,288,(ctx,w,h)=>{
-  screenBase(ctx,w,h,'rasen@lab: ~/jaringan');
+  screenBase(ctx,w,h,'rasen@lab: ~/network');
   const lines=[['$ ping 192.168.1.1',''],['64 bytes: time=0.4 ms ttl=64',''],['$ /ip address print',''],
-    ['0  192.168.1.1/24  LAN',''],['$ queue simple print',''],[' WAN up • 20+ node terhubung',''],
+    ['0  192.168.1.1/24  LAN',''],['$ queue simple print',''],[' WAN up • 20+ nodes connected',''],
     ['$ ssh admin@mikrotik',''],['[RouterOS] > ','#8be9a0']];
   ctx.font='15px monospace'; let y=56;
   for(const [t,c] of lines){ ctx.fillStyle=c||'#bfe3ff'; ctx.fillText(t,18,y); y+=24; }
@@ -1207,11 +1207,11 @@ function pathCamera(f,pos,tgt){
    ISI CHAPTER (data persis dari brief — tanpa nama lengkap)
    ============================================================ */
 const CHAPTERS=[
- { tag:'Bab 01 — Hero', accent:'#ffb35c', accent2:'#6ee7ff', pos:'pos-bl', html:`
-   <div class="eyebrow">Bab 01 · Profil</div>
+ { tag:'Chapter 01 — Hero', accent:'#ffb35c', accent2:'#6ee7ff', pos:'pos-bl', html:`
+   <div class="eyebrow">Chapter 01 · Profile</div>
    <h1>RASEN<span class="acc">NN16</span></h1>
-   <div class="roleLine">Junior Network Technician &amp; IT Support<br><span class="loc">berbasis di Jakarta</span></div>
-   <p>Teknisi infrastruktur IT yang fokus pada <b style="color:var(--ink)">Advanced Networking &amp; Server Management</b> — hands-on MikroTik &amp; LAN, server Debian/Ubuntu, CCTV DVR/NVR, dukungan hardware, dan virtualisasi Proxmox.</p>
+   <div class="roleLine">Junior Network Technician &amp; IT Support<br><span class="loc">based in Jakarta</span></div>
+   <p>IT infrastructure technician focused on <b style="color:var(--ink)">Advanced Networking &amp; Server Management</b> — hands-on MikroTik &amp; LAN, Debian/Ubuntu servers, CCTV DVR/NVR, hardware support, and Proxmox virtualization.</p>
    <p style="font-style:italic">“Dedicated to building dependable hardware setups, crimping clean cables, and configuring solid networks.”</p>
    <div class="chips">
      <div class="chip"><b>35+</b><span>PC</span></div>
@@ -1219,74 +1219,74 @@ const CHAPTERS=[
      <div class="chip"><b>15+</b><span>CCTV</span></div>
      <div class="chip plain" style="color:var(--accent)">Open to Internship / Part-Time / Freelance</div>
    </div>
-   <div class="scrollHint"><span class="chev"></span> Gulir untuk masuk ke lab</div>` },
- { tag:'Bab 02 — Network & MikroTik', accent:'#6ee7ff', accent2:'#ffb35c', pos:'pos-br', html:`
-   <div class="eyebrow">Bab 02 · Network</div>
+   <div class="scrollHint"><span class="chev"></span> Scroll to enter the lab</div>` },
+ { tag:'Chapter 02 — Network & MikroTik', accent:'#6ee7ff', accent2:'#ffb35c', pos:'pos-br', html:`
+   <div class="eyebrow">Chapter 02 · Network</div>
    <h2>Network &amp; <span class="acc">MikroTik</span></h2>
-   <p>Keahlian LAN/MikroTik untuk jaringan <b style="color:var(--ink)">20+ network node</b> — MikroTik RouterOS &amp; Winbox (VLAN, DHCP, routing dasar), konfigurasi switch, access point &amp; wireless LAN, serta crimping kabel UTP/STP RJ45 straight/cross yang rapi.</p>
+   <p>LAN/MikroTik expertise across a <b style="color:var(--ink)">20+ network node</b> — MikroTik RouterOS &amp; Winbox (VLAN, DHCP, basic routing), switch configuration, access points &amp; wireless LAN, and clean UTP/STP RJ45 straight/cross crimping.</p>
    <div class="chips">
      <div class="chip plain">LAN</div><div class="chip plain">MikroTik</div><div class="chip plain">20+ NODE</div><div class="chip plain">WINBOX</div><div class="chip plain">VLAN · DHCP</div><div class="chip plain">RJ45 CRIMPING</div>
    </div>
    <dl class="meta">
-     <div><dt>Sertifikasi</dt><dd>BNSP — Junior Network Administrator (LSP TD)</dd></div>
-     <div><dt>Pengalaman</dt><dd>IT Intern di Nusanode<br>Januari–Maret 2026 (3 bulan)<br><span style="color:var(--muted)">LAN MikroTik, server Debian + MySQL, CCTV DVR/NVR, maintenance hardware</span></dd></div>
+     <div><dt>Certification</dt><dd>BNSP — Junior Network Administrator (LSP TD)</dd></div>
+     <div><dt>Experience</dt><dd>IT Intern at Nusanode<br>January–March 2026 (3 months)<br><span style="color:var(--muted)">MikroTik LAN, Debian + MySQL servers, CCTV DVR/NVR, hardware maintenance</span></dd></div>
    </dl>
-   <div class="scrollHint"><span class="chev"></span> Lanjut ke lab PC</div>` },
- { tag:'Bab 03 — Lab 35+ PC', accent:'#7dd87d', accent2:'#ffb35c', pos:'pos-tl', html:`
-   <div class="eyebrow">Bab 03 · Lab Komputer</div>
+   <div class="scrollHint"><span class="chev"></span> Continue to the PC lab</div>` },
+ { tag:'Chapter 03 — 35+ PC Lab', accent:'#7dd87d', accent2:'#ffb35c', pos:'pos-tl', html:`
+   <div class="eyebrow">Chapter 03 · Computer Lab</div>
    <h2>Lab <span class="acc">35+ PC</span></h2>
-   <p>Perakitan fisik unit PC, cable management, instalasi OS (Windows/Linux), dan deployment lab kelas — termasuk crimping RJ45 UTP, konfigurasi switching jaringan lokal, serta dukungan operasional lab harian.</p>
+   <p>Physical PC assembly, cable management, OS installation (Windows/Linux), and classroom lab deployment, including RJ45 UTP crimping, local network switching configuration, and day-to-day lab operations support.</p>
    <div class="chips">
-     <div class="chip"><b>35+</b><span>PC di Lab</span></div>
+     <div class="chip"><b>35+</b><span>Lab PCs</span></div>
      <div class="chip plain">PC ASSEMBLY</div><div class="chip plain">OS DEPLOYMENT</div><div class="chip plain">CABLE MGMT</div>
    </div>
    <dl class="meta">
-     <div><dt>Pengalaman</dt><dd>ASLAB — 1 tahun selama kelas 11<br>Agustus 2024 – Agustus 2025<br><span style="color:var(--muted)">School Computer Laboratory, SMK Media Informatika</span></dd></div>
-     <div><dt>Fokus</dt><dd>Assembly workstation · OS deploy · switching lokal</dd></div>
+     <div><dt>Experience</dt><dd>ASLAB, 1 year during Grade 11<br>August 2024 – August 2025<br><span style="color:var(--muted)">School Computer Laboratory, SMK Media Informatika</span></dd></div>
+     <div><dt>Focus</dt><dd>Workstation assembly · OS deployment · local switching</dd></div>
    </dl>
-   <div class="scrollHint"><span class="chev"></span> Lanjut ke CCTV</div>` },
- { tag:'Bab 04 — CCTV 15+ Titik', accent:'#ff8a7a', accent2:'#6ee7ff', pos:'pos-bl', html:`
-   <div class="eyebrow">Bab 04 · Pengawasan</div>
-   <h2>CCTV <span class="acc">15+ Titik</span></h2>
-   <p>Instalasi CCTV IP/analog untuk <b style="color:var(--ink)">15+ titik</b> pantau — wiring daya &amp; data, distribusi power, serta integrasi recorder DVR/NVR dengan layar monitoring lokal.</p>
+   <div class="scrollHint"><span class="chev"></span> Continue to CCTV</div>` },
+ { tag:'Chapter 04 — 15+ CCTV Points', accent:'#ff8a7a', accent2:'#6ee7ff', pos:'pos-bl', html:`
+   <div class="eyebrow">Chapter 04 · Surveillance</div>
+   <h2>CCTV <span class="acc">15+ Points</span></h2>
+   <p>IP/analog CCTV installation across <b style="color:var(--ink)">15+ monitoring points</b>, covering power &amp; data wiring, power distribution, and DVR/NVR recorder integration with local monitoring displays.</p>
    <div class="chips">
-     <div class="chip"><b>15+</b><span>Titik CCTV</span></div>
+     <div class="chip"><b>15+</b><span>CCTV Points</span></div>
      <div class="chip plain">DVR/NVR</div><div class="chip plain">IP CAMERA</div><div class="chip plain">ANALOG</div>
    </div>
    <dl class="meta">
-     <div><dt>Cakupan</dt><dd>Instalasi kamera · wiring daya &amp; data · konfigurasi DVR/NVR · layar monitoring</dd></div>
+     <div><dt>Scope</dt><dd>Camera installation · power &amp; data wiring · DVR/NVR configuration · monitoring displays</dd></div>
    </dl>
-   <div class="scrollHint"><span class="chev"></span> Lanjut ke server</div>` },
- { tag:'Bab 05 — Server Debian/MySQL', accent:'#c792ea', accent2:'#6ee7ff', pos:'pos-bl', html:`
-   <div class="eyebrow">Bab 05 · Server</div>
+   <div class="scrollHint"><span class="chev"></span> Continue to the server</div>` },
+ { tag:'Chapter 05 — Debian/MySQL Server', accent:'#c792ea', accent2:'#6ee7ff', pos:'pos-bl', html:`
+   <div class="eyebrow">Chapter 05 · Server</div>
    <h2>Server <span class="acc">Debian</span> &amp; MySQL</h2>
-   <p>Server Debian/Ubuntu untuk layanan web &amp; storage lokal (Apache/Nginx, XAMPP/LAMP, MySQL/MariaDB) — termasuk praktik virtualisasi <b style="color:var(--ink)">Proxmox</b> dengan Debian &amp; Windows Server.</p>
+   <p>Debian/Ubuntu servers for local web &amp; storage services (Apache/Nginx, XAMPP/LAMP, MySQL/MariaDB), including hands-on <b style="color:var(--ink)">Proxmox</b> virtualization with Debian &amp; Windows Server.</p>
    <div class="chips">
      <div class="chip plain">DEBIAN</div><div class="chip plain">UBUNTU</div><div class="chip plain">MYSQL</div><div class="chip plain">APACHE/NGINX</div><div class="chip plain">PROXMOX</div>
    </div>
    <dl class="meta">
-     <div><dt>Pengalaman</dt><dd>IT Intern di Nusanode, Januari–Maret 2026 (3 bulan)<br><span style="color:var(--muted)">Infrastruktur cloud, server Debian + MySQL, jaringan MikroTik</span></dd></div>
+     <div><dt>Experience</dt><dd>IT Intern at Nusanode, January–March 2026 (3 months)<br><span style="color:var(--muted)">Cloud infrastructure, Debian + MySQL servers, MikroTik networking</span></dd></div>
    </dl>
-   <div class="scrollHint"><span class="chev"></span> Terakhir: kontak &amp; orbit bebas</div>` },
- { tag:'Bab 06 — Kontak + Orbit Bebas', accent:'#ffb35c', accent2:'#6ee7ff', pos:'pos-bl', html:`
-   <div class="eyebrow">Bab 06 · Kontak</div>
-   <h2>Mari <span class="acc">Terhubung</span></h2>
-   <p>Terbuka untuk internship, part-time, dan freelance di bidang network, PC assembly, server &amp; maintenance. Kuliah Senin–Kamis, tersedia fleksibel Jumat–Minggu dan malam hari, hybrid/remote.</p>
-   <p>PC assembly &amp; lab setup · LAN MikroTik · server Debian/Ubuntu + MySQL · CCTV DVR/NVR · maintenance hardware · web &amp; database · Proxmox · IoT Arduino</p>
+   <div class="scrollHint"><span class="chev"></span> Finally: contact &amp; free orbit</div>` },
+ { tag:'Chapter 06 — Contact + Free Orbit', accent:'#ffb35c', accent2:'#6ee7ff', pos:'pos-bl', html:`
+   <div class="eyebrow">Chapter 06 · Contact</div>
+   <h2>Let's <span class="acc">Connect</span></h2>
+   <p>Open to internships, part-time, and freelance work in networking, PC assembly, servers &amp; maintenance. Classes run Monday–Thursday; available flexibly Friday–Sunday and evenings, hybrid/remote.</p>
+   <p>PC assembly &amp; lab setup · MikroTik LAN · Debian/Ubuntu + MySQL servers · CCTV DVR/NVR · hardware maintenance · web &amp; database · Proxmox · Arduino IoT</p>
    <dl class="meta">
-     <div><dt>Sertifikasi</dt><dd>BNSP Junior Network Administrator (LSP TD)</dd></div>
-     <div><dt>Pengalaman</dt><dd>ASLAB 1 tahun, kelas 11 (Agu 2024 – Agu 2025) · IT Intern Nusanode Jan–Mar 2026 (3 bulan)</dd></div>
-     <div><dt>Ketersediaan</dt><dd>Kuliah Senin–Kamis · fleksibel Jumat–Minggu &amp; malam · hybrid/remote</dd></div>
-     <div><dt>Pendidikan</dt><dd>SMK Media Informatika — TJKT 2026<br>Universitas Budi Luhur — Semester 1</dd></div>
-     <div><dt>Proyek</dt><dd>Instalasi lab komputer · server Linux lokal · CCTV &amp; DVR/NVR · virtualisasi Proxmox · desain jaringan Cisco · IoT smart home Arduino</dd></div>
+     <div><dt>Certification</dt><dd>BNSP Junior Network Administrator (LSP TD)</dd></div>
+     <div><dt>Experience</dt><dd>ASLAB 1 year, Grade 11 (Aug 2024 – Aug 2025) · IT Intern at Nusanode, Jan–Mar 2026 (3 months)</dd></div>
+     <div><dt>Availability</dt><dd>Classes Mon–Thu · flexible Fri–Sun &amp; evenings · hybrid/remote</dd></div>
+     <div><dt>Education</dt><dd>SMK Media Informatika, TJKT 2026<br>Universitas Budi Luhur, Semester 1</dd></div>
+     <div><dt>Projects</dt><dd>Computer lab installation · local Linux servers · CCTV &amp; DVR/NVR · Proxmox virtualization · Cisco network design · Arduino smart-home IoT</dd></div>
    </dl>
    <div class="cardBtns">
      <a class="btnPrimary" href="https://github.com/RASENNN16" target="_blank" rel="noopener">GitHub</a>
      <a class="btnGhost" href="https://www.instagram.com/rasennn16/" target="_blank" rel="noopener">Instagram</a>
      <a class="btnGhost" href="https://www.linkedin.com/in/alif-kumara-rasendriya-b78b06389/" target="_blank" rel="noopener">LinkedIn</a>
-     <button class="btnGhost" id="orbitBtn">Putar Lab 360°</button>
+     <button class="btnGhost" id="orbitBtn">Spin the Lab 360°</button>
    </div>
-   <div class="scrollHint"><span class="chev"></span> Drag di layar untuk orbit bebas</div>` },
+   <div class="scrollHint"><span class="chev"></span> Drag on screen for free orbit</div>` },
 ];
 
 /* ---------------- UI: kartu, rail, toast ---------------- */
@@ -1312,7 +1312,7 @@ function setChapter(n){
   canvas.style.touchAction = n===5 ? 'none' : 'pan-y';
 }
 cardInner.addEventListener('click',e=>{
-  if(e.target.id==='orbitBtn'){ autoOrbit=!autoOrbit; showToast(autoOrbit?'Orbit otomatis aktif — drag untuk mengambil alih.':'Orbit otomatis mati.'); }
+  if(e.target.id==='orbitBtn'){ autoOrbit=!autoOrbit; showToast(autoOrbit?'Auto-orbit on. Drag to take over.':'Auto-orbit off.'); }
 });
 function scrollToChapter(n){
   const max=document.documentElement.scrollHeight-innerHeight;
@@ -1334,7 +1334,7 @@ arToggle.addEventListener('click',()=>{
 const AR_DEFS=[
  { html:'<b>MIKROTIK</b> — <i>20+ NODE</i>', anchor:new THREE.Vector3(-1.33,1.22,-4.58), dx:-152, dy:-44 },
  { html:'<b>RACK SERVER</b>', anchor:new THREE.Vector3(-3.95,2.3,-4.3), dx:118, dy:-84 },
- { html:'<b>CCTV</b> — <i>15+ TITIK</i>', anchor:new THREE.Vector3(6.55,3.3,-4.55), dx:-128, dy:-44 },
+ { html:'<b>CCTV</b> — <i>15+ POINTS</i>', anchor:new THREE.Vector3(6.55,3.3,-4.55), dx:-128, dy:-44 },
  { html:'<b>DEBIAN SERVER</b> — <i>MYSQL</i>', anchor:new THREE.Vector3(3.63,1.32,-4.6), dx:-70, dy:-104 },
  { html:'<b>LAB</b> — <i>35+ PC</i>', anchor:new THREE.Vector3(-0.8,1.5,-1.5), dx:84, dy:62 },
  { html:'<b>MEJA HARDWARE</b>', anchor:new THREE.Vector3(6.2,1.05,0.2), dx:-182, dy:-70 },
