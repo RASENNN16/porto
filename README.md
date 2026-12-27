@@ -1,20 +1,21 @@
-# RASENNN16 — Portofolio 3D Interaktif
+# RASENNN16 — Interactive 3D Portfolio
 
-Portofolio 3D interaktif RASENNN16 (Junior Network Technician & IT Support) dalam satu file `index.html`, dengan Three.js via CDN dan scroll-driven chapters.
+Interactive 3D portfolio of RASENNN16 (Junior Network Technician & IT Support, Jakarta) in a single `index.html` file, with Three.js via CDN and scroll-driven chapters covering MikroTik/LAN networking, a 35+ PC computer lab, CCTV, and Debian/MySQL servers.
 
 Live: https://portfolio-linux-eta.vercel.app/
 
-## Struktur
+## Structure
 
-- `index.html` — seluruh situs (markup, style, dan script) dalam satu file
-- `favicon.svg` — ikon situs
+- `index.html` — the entire site (markup, styles, and script) in one file
+- `favicon.svg` — site icon
+- `vercel.json` — static deployment configuration
 
-## Menjalankan Lokal
+## Run Locally
 
-Tidak perlu build. Buka `index.html` langsung di browser, atau jalankan static server:
+No build step needed. Open `index.html` directly in a browser, or run a static server:
 
 ```bash
 python3 -m http.server 8000
 ```
 
-lalu buka http://localhost:8000
+then open http://localhost:8000
