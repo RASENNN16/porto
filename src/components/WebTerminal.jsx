@@ -27,7 +27,7 @@ const COMMANDS = {
     '  ║  Education  : TJKT Graduate 2026 • Undergraduate Sem 1 ║',
     '  ║  Focus      : MikroTik, LAN, Linux Server, CCTV,       ║',
     '  ║               Proxmox Virtualization & IT Support      ║',
-    '  ║  Experience : ASLAB 1 year, Grade 11 (2024-2025) • IT Intern Jan-Mar 2026 ║',
+    '  ║  Experience : ASLAB 1yr, Grade 11 • Intern Jan-Mar 2026  ║',
     '  ║  Location   : Jakarta, Indonesia                       ║',
     '  ║  Status     : 🟢 Ready for IT Support / Network Tech   ║',
     '  ║                                                        ║',
