@@ -2,7 +2,7 @@
 
 Interactive 3D portfolio of RASENNN16 (Junior Network Technician & IT Support, Jakarta) in a single `index.html` file, with Three.js via CDN and scroll-driven chapters covering MikroTik/LAN networking, a 35+ PC computer lab, CCTV, and Debian/MySQL servers.
 
-Live: https://portfolio-linux-eta.vercel.app/
+Live: https://portfolio.rasennn.my.id/
 
 ## Structure
 
